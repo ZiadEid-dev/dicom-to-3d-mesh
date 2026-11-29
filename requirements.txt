@@ -1,0 +1,7 @@
+numpy>=1.24
+pydicom>=3.0
+scikit-image>=0.22
+# Optional: decoders for compressed DICOM (JPEG / JPEG-LS / JPEG 2000)
+pylibjpeg>=2.0
+pylibjpeg-libjpeg>=2.1
+pylibjpeg-openjpeg>=2.3

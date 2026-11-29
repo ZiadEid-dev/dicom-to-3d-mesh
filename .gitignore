@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Patient data and generated meshes - never commit these
+*.dcm
+*.dicom
+DICOMDIR
+*.ply
+*.stl
+*.obj
+
+# macOS
+.DS_Store
+
+# Old prototype script (kept locally only)
+import os.py
